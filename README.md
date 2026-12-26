@@ -61,4 +61,4 @@ A lightweight, offline Windows desktop GIS converter built with Python & PyQt5 f
 > **Note:** On older Windows 7 systems, you may need **KB2999226 (Universal C Runtime)** and **Visual C++ Redistributable 2015–2019**.
 
 ---
-made by google gemini 
+تمت بفضل الله وعونه وما توفيقي الا بالله ثم بمساعده الذكاء الصناعي جوجل جميناي
